@@ -1,0 +1,39 @@
+# PockStream Release Notes
+
+All notable player-facing updates across official PockStream releases are documented here.
+- **Official Website & Latest Installer**: [https://pockstream.com/#downloads](https://pockstream.com/#downloads)
+
+---
+
+## v1.1.2 · Build 30 (2026-12-16)
+**More Reliable PS5 Remote Startup & Smoother Pro Checkout Flow**
+- Improved PS5 remote connection stability across strict NAT and cross-region networks for more reliable remote startup.
+- Improved Pro plan checkout responsiveness and smoother store purchase flow.
+
+---
+
+## v1.1.1 · Build 29 (2026-12-16)
+**Major PS5 Remote Upgrade & Native Windows DualSense / DS4 Support**
+- Major PS5 remote streaming upgrade: fixed remote audio, accelerated visual recovery on packet loss, and refined initial latency display.
+- Smarter network resilience protects healthy streams from transient network changes, speeds up cancel/reconnect, and adds clear connection guidance.
+- Improved remote PS5 button reliability plus native plug-and-play Windows support for DualSense & DualShock 4 controllers (wired & Bluetooth, full PS5/Xbox mapping including PS/Guide, View/Menu, Touchpad, and rumble).
+- Polished sub-24h Pro hourly countdown, reliable Windows update installer retry, and steadier PSN nickname loading.
+
+---
+
+## v1.1.0 · Build 28 (2026-12-15)
+**UI Polish, Stronger Remote Connectivity & Smoother Windows Playback**
+- **Refined Cross-Platform UI & Desktop Polish**: Unified translucent HUD overlay cards across Windows and mobile, crisp rounded Windows icon, and clearer remote console status.
+- **Stronger Remote Play Connectivity**: Improved PS5 remote handshake reliability across strict office networks and 5G cellular connections.
+- **Smoother Windows Presentation**: Upgraded frame handoff synchronization on Windows to eliminate occasional frame flicker during intensive play or recording.
+- **Clearer Activation & Updates**: Instant in-dialog activation status feedback, streamlined Pro view, and in-app update dialogs with full release notes.
+
+---
+
+## v1.0.0 · Build 25 (2026-12-14)
+**Official Windows One-Click Installer Launch**
+- Official Windows one-click installer launch with native hardware decoding and smooth in-app updates.
+- Direct P2P streaming for both PS5 & Xbox with AMD FSR upscaling and up to 120FPS frame generation.
+- Faster LAN discovery, higher remote streaming bitrate, and refreshed deep-space connection experience.
+- Real-time translucent HUD overlay for live picture enhancement, aspect ratio, and touch controls.
+- Full 12-language support with plug-and-play controller compatibility.

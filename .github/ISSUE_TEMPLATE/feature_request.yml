@@ -1,0 +1,24 @@
+name: Feature Request
+description: Suggest an improvement, controller support, or quality-of-life feature
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Picture Quality, Upscaling & Frame Generation
+        - Remote Connectivity & NAT Diagnostics
+        - Controllers, Touch Overlay & Key Mapping
+        - New Platform Support (macOS, SteamOS, TV, etc.)
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Feature Description
+      placeholder: "Tell us what problem this solves or how you would like it to work..."
+    validations:
+      required: true

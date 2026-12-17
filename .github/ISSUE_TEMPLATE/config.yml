@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🎮 Official Discord Community (Live Help & Announcements)
+    url: https://pockstream.com/discord
+    about: Ask quick setup questions and get live help in #support
+  - name: 🌐 Official Website & Illustrated NAT Guide
+    url: https://pockstream.com/guides/fix-remote-play-high-latency-strict-nat-xbox-ps5/
+    about: Step-by-step illustrated guide for 5G, IPv6, Open NAT, and gaming boosters

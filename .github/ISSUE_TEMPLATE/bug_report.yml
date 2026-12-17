@@ -1,0 +1,61 @@
+name: Bug Report
+description: Report a connection, audio/video, or controller issue
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **Security Note**: Never paste license keys, passwords, or private account tokens here. Use the sanitized `LOG-XXXXX` code generated via `Settings -> Advanced -> Upload Diagnostic Logs`.
+  - type: dropdown
+    id: console
+    attributes:
+      label: Console
+      options:
+        - PS5
+        - Xbox Series X|S
+        - Xbox One
+        - Both (PS5 & Xbox)
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Client Platform
+      options:
+        - Windows 10 / 11 PC
+        - Android Phone / Tablet / Handheld
+        - iOS / iPadOS
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App Version & Device Model
+      placeholder: "e.g. v1.1.2 (Build 30) — Windows 11 RTX 4060 / Pixel 9 / iPhone 15"
+    validations:
+      required: true
+  - type: dropdown
+    id: network
+    attributes:
+      label: Network Environment
+      options:
+        - Home LAN (Same Wi-Fi / Ethernet)
+        - Remote — 5G / 4G Mobile Data
+        - Remote — Another Home Wi-Fi
+        - Remote — Office / Campus / Hotel Wi-Fi
+    validations:
+      required: true
+  - type: input
+    id: ticket
+    attributes:
+      label: Sanitized Diagnostic Ticket Code (Optional, Recommended)
+      placeholder: "LOG-XXXXX"
+  - type: textarea
+    id: details
+    attributes:
+      label: What happened & Steps to Reproduce
+      placeholder: "Describe what you saw on screen or any error message..."
+    validations:
+      required: true
