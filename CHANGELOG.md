@@ -5,6 +5,12 @@ All notable player-facing updates across official PockStream releases are docume
 
 ---
 
+## v1.1.3 · Build 36 (2026-12-18)
+**Smart Dual-Mode Frame Generation (30->60 & 60->120) & Stronger 5G Remote Connectivity**
+- Smart Dual-Mode SmoothMotion on Windows (30->60 BETA & 60->120): Automatically boosts 30fps console titles to smooth 60fps (including on 60Hz monitors for PS5) and 60fps titles up to 120fps on high-refresh displays, with live HUD mode badges and automatic low-VRAM fallback.
+
+---
+
 ## v1.1.2 · Build 30 (2026-12-16)
 **More Reliable PS5 Remote Startup & Smoother Pro Checkout Flow**
 - Improved PS5 remote connection stability across strict NAT and cross-region networks for more reliable remote startup.
