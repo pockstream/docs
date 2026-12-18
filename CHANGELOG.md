@@ -5,6 +5,14 @@ All notable player-facing updates across official PockStream releases are docume
 
 ---
 
+## v1.1.4 · Build 44 (2026-12-19)
+**Xbox 1080p/2K & 30 Mbps, PS5 100 Mbps LAN + Live Covers & Gen-2 120FPS SmoothMotion**
+- Xbox HD & 2K Streaming Upgrade: Added 1080p and 2K (1440p BETA) resolutions with customizable bitrate up to 30 Mbps, plus seamless multi-Microsoft-account switching.
+- PS5 100 Mbps LAN Bitrate & Live Game Covers: Unlocked up to 100 Mbps LAN bitrate for PS5, live Now-Playing & Recently-Played HD game cover art on Home console cards, and second-generation anti-artifact 60->120 SmoothMotion on Windows.
+- Controller & Remote Polish: Auto-hides touch controls when a physical controller connects (restoring on unplug), cleaner Xbox audio across platforms, and smoother 5G remote connectivity.
+
+---
+
 ## v1.1.3 · Build 36 (2026-12-18)
 **Smart Dual-Mode Frame Generation (30->60 & 60->120) & Stronger 5G Remote Connectivity**
 - Smart Dual-Mode SmoothMotion on Windows (30->60 BETA & 60->120): Automatically boosts 30fps console titles to smooth 60fps (including on 60Hz monitors for PS5) and 60fps titles up to 120fps on high-refresh displays, with live HUD mode badges and automatic low-VRAM fallback.
