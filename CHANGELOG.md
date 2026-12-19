@@ -5,6 +5,14 @@ All notable player-facing updates across official PockStream releases are docume
 
 ---
 
+## v1.1.5 · Build 45 (2026-12-19)
+**Multi-Xbox Isolated Sign-In, Native IPv6 Direct Streaming & Multi-Router LAN Discovery**
+- Multi-Xbox & Multi-Account Upgrade: Adding an Xbox console now goes straight to fresh sign-in with an isolated in-app login window to prevent browser account mix-ups, displaying dedicated Home cards for every signed-in Xbox account.
+- Direct IPv6 Remote Play & Multi-Router Home LAN: Enabled dual-stack native IPv6 direct Xbox streaming on Windows and Apple devices, restored cross-subnet PS5 pairing & wake across multi-router home networks, and isolated virtual VPN/proxy adapters from hijacking direct routes.
+- Streaming & Cellular Stability Polish: Improved pure-5G connection reliability, automatic LAN rescan after permission grant, and smoother Apple video frame pacing under network jitter.
+
+---
+
 ## v1.1.4 · Build 44 (2026-12-19)
 **Xbox 1080p/2K & 30 Mbps, PS5 100 Mbps LAN + Live Covers & Gen-2 120FPS SmoothMotion**
 - Xbox HD & 2K Streaming Upgrade: Added 1080p and 2K (1440p BETA) resolutions with customizable bitrate up to 30 Mbps, plus seamless multi-Microsoft-account switching.
