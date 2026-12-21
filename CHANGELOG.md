@@ -5,6 +5,15 @@ All notable player-facing updates across official PockStream releases are docume
 
 ---
 
+## v1.1.6 · Build 54 (2026-12-21)
+**Faster 5G Remote Play, Dual-Wi-Fi Anti-Artifact, Xbox Dual-Stack Recovery & Foldable Layout**
+- Faster & More Reliable 5G Remote Play: Significantly reduced PS5 cellular connection time, improved dynamic and symmetric NAT hole-punching hit rates, and added smart post-exit reconnect protection, concurrent switch safety, and automatic busy-host retry.
+- Dual-Wi-Fi Anti-Artifact & Low-Latency Wireless: Added LAN packet-reorder anti-artifact protection with rapid keyframe recovery across all quality presets, smart hardware HEVC auto-selection, and OS-level low-latency Wi-Fi hardware lock.
+- Xbox Dual-Stack Recovery & Adapter Precision: Added automatic pre-stream IPv6 recovery and canonical address matching for Xbox remote sessions, while eliminating false VPN detection on dual-SIM and system cellular tunnels.
+- Foldable & Split-Posture Experience Upgrade: Optimized layout for foldable displays and tabletop half-fold compact viewports with full-width 16:9 upper video above the hinge and zero-overlap PS5/Xbox virtual controls.
+
+---
+
 ## v1.1.5 · Build 45 (2026-12-19)
 **Multi-Xbox Isolated Sign-In, Native IPv6 Direct Streaming & Multi-Router LAN Discovery**
 - Multi-Xbox & Multi-Account Upgrade: Adding an Xbox console now goes straight to fresh sign-in with an isolated in-app login window to prevent browser account mix-ups, displaying dedicated Home cards for every signed-in Xbox account.
