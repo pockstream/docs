@@ -5,6 +5,14 @@ All notable player-facing updates across official PockStream releases are docume
 
 ---
 
+## v1.1.7 · Build 55 (2026-12-22)
+**Stronger 5G Remote Connectivity, 2K Super Resolution + Keep-Awake & Faster Xbox Reconnect**
+- Stronger 5G Remote Connectivity & Jitter Resilience: Upgraded PS5 multi-egress NAT hole-punching, verified endpoint prioritization, and out-of-order control packet reordering for higher cellular remote-play success rates.
+- 2K Super Resolution, High-Refresh Display & Screen-Awake Protection: Added up to 2K (2560x1440) GPU super-resolution output for PS5 with automatic same-resolution high-refresh display matching, plus automatic screen-awake protection across all platforms during active streaming.
+- Faster Xbox Reconnect, Per-Console Quality & Controller Compatibility: Added smart Xbox auth caching for faster launches, per-console 720p / 1080p / 2K quality persistence, touch-only A/B button swap, and improved analog trigger & right-stick support across Bluetooth and third-party controllers.
+
+---
+
 ## v1.1.6 · Build 54 (2026-12-21)
 **Faster 5G Remote Play, Dual-Wi-Fi Anti-Artifact, Xbox Dual-Stack Recovery & Foldable Layout**
 - Faster & More Reliable 5G Remote Play: Significantly reduced PS5 cellular connection time, improved dynamic and symmetric NAT hole-punching hit rates, and added smart post-exit reconnect protection, concurrent switch safety, and automatic busy-host retry.
