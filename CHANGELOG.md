@@ -5,6 +5,15 @@ All notable player-facing updates across official PockStream releases are docume
 
 ---
 
+## v1.1.8 · Build 56 (2026-12-22)
+**Per-Console Network Health Check, Xbox 1080p/2K Tiers & Live VPN Warning**
+- Added per-console Network Health Check and plain-language connection diagnostics for PS5 & Xbox.
+- Unlocked Xbox 1080p HD & 1440p (BETA) quality tiers plus 1P controller guidance.
+- Added live VPN/proxy detour warning during connection and upgraded in-app update prompt cards.
+- Improved long-session Xbox token persistence, PS5 standby-on-exit consistency, and overall stability.
+
+---
+
 ## v1.1.7 · Build 55 (2026-12-22)
 **Stronger 5G Remote Connectivity, 2K Super Resolution + Keep-Awake & Faster Xbox Reconnect**
 - Stronger 5G Remote Connectivity & Jitter Resilience: Upgraded PS5 multi-egress NAT hole-punching, verified endpoint prioritization, and out-of-order control packet reordering for higher cellular remote-play success rates.
