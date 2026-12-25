@@ -5,6 +5,15 @@ All notable player-facing updates across official PockStream releases are docume
 
 ---
 
+## v1.2.0 · Build 78 (2026-12-26)
+**Pure Native Xbox Engine, PS5 Smart LAN & High-Bitrate Unlock, and Edge-Clean 120FPS Upscaling**
+- Launched a pure native Xbox streaming engine that cuts input latency and boosts 5G packet-loss recovery.
+- Added PS5 smart home-LAN preference with higher bitrate unlock and smoother exit/reconnect transitions.
+- Upgraded up to 120 FPS super-resolution and SmoothMotion across platforms to eliminate motion-edge artifacts on large screens.
+- Refined per-console Network Health Check, active VPN direct-connect compatibility, and controller stability.
+
+---
+
 ## v1.1.8 · Build 56 (2026-12-22)
 **Per-Console Network Health Check, Xbox 1080p/2K Tiers & Live VPN Warning**
 - Added per-console Network Health Check and plain-language connection diagnostics for PS5 & Xbox.
