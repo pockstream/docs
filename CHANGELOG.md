@@ -5,6 +5,14 @@ All notable player-facing updates across official PockStream releases are docume
 
 ---
 
+## v1.2.1 · Build 79 (2026-12-26)
+**Instant Home-Wi-Fi PS5 LAN Direct Play, Seamless Remote Handoff & Smoother Rest Mode Wake**
+- Restored ultra-fast default home-Wi-Fi LAN direct play for paired PS5 consoles with seamless automatic switching to remote play when away from home.
+- Improved PS5 Rest Mode cross-network wake transitions for faster, more reliable remote startup.
+- Refined remote connection waiting prompts across all 12 supported languages for clearer live status feedback.
+
+---
+
 ## v1.2.0 · Build 78 (2026-12-26)
 **Pure Native Xbox Engine, PS5 Smart LAN & High-Bitrate Unlock, and Edge-Clean 120FPS Upscaling**
 - Launched a pure native Xbox streaming engine that cuts input latency and boosts 5G packet-loss recovery.
