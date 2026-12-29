@@ -5,6 +5,14 @@ All notable player-facing updates across official PockStream releases are docume
 
 ---
 
+## v1.2.2 · Build 80 (2026-12-29)
+**Dense Optical-Flow 120FPS, Capture-Card-Free MP4 Recording & Visual KBM Mapping**
+- Upgraded dense optical-flow frame generation and dual-tier super-resolution (with NVIDIA RTX VSR/Optical Flow, Apple MetalFX, and live split-screen comparison) for smoother 4K 120FPS streaming.
+- Added standalone borderless desktop streaming window, zero-reencode MP4 recording & 30s instant replay, visual keyboard-and-mouse mapping, and distraction-free F8 mouse lock.
+- Added 60-minute friend referral rewards, improved PSN/Xbox token refresh stability, automatic home LAN switch for paired PS5 consoles, and Xbox 1440p/anti-idle reliability.
+
+---
+
 ## v1.2.1 · Build 79 (2026-12-26)
 **Instant Home-Wi-Fi PS5 LAN Direct Play, Seamless Remote Handoff & Smoother Rest Mode Wake**
 - Restored ultra-fast default home-Wi-Fi LAN direct play for paired PS5 consoles with seamless automatic switching to remote play when away from home.
