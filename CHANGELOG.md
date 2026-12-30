@@ -5,6 +5,14 @@ All notable player-facing updates across official PockStream releases are docume
 
 ---
 
+## v1.2.3 · Build 82 (2026-12-31)
+**Built-In Windows D3D11VA HEVC/HDR10, SmoothFlow Lite & One-Tap PS5 Pairing**
+- Added built-in Windows D3D11VA H.265/HEVC (8-bit SDR & 10-bit HDR10) hardware decoding without external Store codec extensions, plus R30 / SmoothFlow Lite adaptive frame-budget pacing and 4K dark-scene denoising.
+- Added one-tap same-account PS5 pairing without an 8-digit PIN and a 35s cloud session cooldown bar, boosting cross-carrier & 5G packet-loss resilience and automatic long-session token refresh on room release.
+- Upgraded Windows silent in-place self-updates, single-instance window activation, and redesigned friend referral share cards.
+
+---
+
 ## v1.2.2 · Build 80 (2026-12-29)
 **Dense Optical-Flow 120FPS, Capture-Card-Free MP4 Recording & Visual KBM Mapping**
 - Upgraded dense optical-flow frame generation and dual-tier super-resolution (with NVIDIA RTX VSR/Optical Flow, Apple MetalFX, and live split-screen comparison) for smoother 4K 120FPS streaming.
