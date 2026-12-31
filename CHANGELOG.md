@@ -5,6 +5,14 @@ All notable player-facing updates across official PockStream releases are docume
 
 ---
 
+## v1.2.4 · Build 83 (2026-12-31)
+**Concurrent Dual-Window Desktop Streaming, Native PS5 DualSense Compatibility & 5G Anti-Artifact Shield**
+- Added persistent desktop lobby and concurrent multi-console dual-window streaming so console cards and settings stay accessible while streaming up to two different consoles side by side.
+- Strengthened native PS5 DualSense game compatibility and upgraded mobile 5G connectivity with two-stage progressive NAT traversal and a 200ms reversible weak-network anti-artifact shield.
+- Added multi-layer browser PSN login fallback and refined multi-PSN account card pairing with smart same-Wi-Fi LAN acceleration and one-tap 8-digit PIN switch.
+
+---
+
 ## v1.2.3 · Build 82 (2026-12-31)
 **Built-In Windows D3D11VA HEVC/HDR10, SmoothFlow Lite & One-Tap PS5 Pairing**
 - Added built-in Windows D3D11VA H.265/HEVC (8-bit SDR & 10-bit HDR10) hardware decoding without external Store codec extensions, plus R30 / SmoothFlow Lite adaptive frame-budget pacing and 4K dark-scene denoising.
